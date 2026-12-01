@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+Keep portfolio sections in focused site components and compose them in the root route so new capabilities stay separate from the existing project showcase.
